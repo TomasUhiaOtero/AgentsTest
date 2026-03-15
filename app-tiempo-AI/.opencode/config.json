@@ -1,0 +1,6 @@
+{
+    "shell": "C:\\PROGRAMAS\\Git\\bin\\bash.exe",
+    "model": "claude-sonnet-4-5",
+    "instructions": "AGENTS.md",
+    "skills": "./skills/"
+  }
